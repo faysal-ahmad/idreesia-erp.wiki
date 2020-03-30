@@ -2,7 +2,11 @@
 
 This is a custom built ERP to automate and digitize the processes for `Idreesia`, a non-profit organization, to fulfill the requirements and process flows of the organization.
 
-![Web Home Page](./web-home-page.png)
+## Web Home Page
+
+<img src="web-home-page.png" alt="Web Home Page" />
+
+## Mobile Main Page
 
 <img src="mobile-main-page.png" alt="Mobile Main Page" width="200"/>
 
