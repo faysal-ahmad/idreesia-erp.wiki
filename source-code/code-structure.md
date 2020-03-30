@@ -11,19 +11,11 @@ This is written as a Meteor Package that contains common code used by other proj
 ## Idreesia-Web
 
 This is the front-end for the Web Application. It uses the `antd` library to build the UI. Most of the code uses HOCs in it's implementation. However gradually this is being converted to use React Hooks instead.
-Currently there are five modules built in the web application.
-
-- Admin
-- Accounts
-- HR
-- Inventory
-- Security
-
 The main web application contains a shell which provides the main navigation features for the application. It uses React Suspense and dynamic imports to lazy load the modules when the user clicks on a link for the module.
 
 ## Idreesia-Mobile
 
-This is currently a work in progress. It is being built as an installable PWA that will have offline data capabilities.
+This is a Meteor/Cordova app for the android and ios platform. The front-end is built using React and the `antd-mobile` library.
 
 ## Idreesia-Jobs
 
