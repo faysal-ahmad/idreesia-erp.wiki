@@ -1,17 +1,18 @@
 Source Code
 
-- [Code Structure](./source-code/code-structure)
-- [Bundle Size Optimiztions](./source-code/optimizations.md)
-- [Searching & Pagination](./source-code/searching-and-pagination.md)
+- [Code Structure](./code-structure.md)
+- [Bundle Size Optimiztions](./optimizations.md)
+- [Searching & Pagination](./searching-and-pagination.md)
 
 DevOps
 
-- [Building & Deployment](./devops/building-and-deployment.md)
-- [Database Backups](./devops/database-backups.md)
+- [Building & Deployment](./building-and-deployment.md)
+- [Database Backups](./database-backups.md)
 
 Web Modules
 
-- [Inventory](./web/inventory/main.md)
+- [Inventory](./inventory-main.md)
+- [Security](./security-main.md)
 
 Mobile Modules
 
