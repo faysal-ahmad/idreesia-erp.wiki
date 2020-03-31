@@ -1,4 +1,20 @@
-Source Code
+[Home](./)
+
+Web Modules
+
+- [Admin](./admin-main)
+- [HR](./hr-main)
+- [Outstation](./outstation-main)
+- [Inventory](./inventory-main)
+- [Security](./security-main)
+
+Mobile Modules
+
+- [Security](./security-main)
+
+Jobs Server
+
+Implementation
 
 - [Code Structure](./code-structure)
 - [Bundle Size Optimiztions](./optimizations)
@@ -8,14 +24,5 @@ DevOps
 
 - [Building & Deployment](./building-and-deployment)
 - [Database Backups](./database-backups)
-
-Web Modules
-
-- [Inventory](./inventory-main)
-- [Security](./security-main)
-
-Mobile Modules
-
-Jobs Server
 
 External Integrations
