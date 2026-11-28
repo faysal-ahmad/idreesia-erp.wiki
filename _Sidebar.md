@@ -1,28 +1,15 @@
 [Home](./)
 
-Web Modules
+**Web Modules**
 
 - [Admin](./admin-main)
-- [HR](./hr-main)
-- [Outstation](./outstation-main)
-- [Inventory](./inventory-main)
+- [HR Employees](./hr-employees-main)
+- [HR Karkuns](./hr-karkuns-main)
+- [Purchasing](./purchasing-main)
+- [Stores](./stores-main)
 - [Security](./security-main)
+- [Workspaces](./workspaces-main)
 
-Mobile Modules
+**Mobile**
 
-- [Security](./security-main)
-
-Jobs Server
-
-Implementation
-
-- [Code Structure](./code-structure)
-- [Bundle Size Optimiztions](./optimizations)
-- [Searching & Pagination](./searching-and-pagination)
-
-DevOps
-
-- [Building & Deployment](./building-and-deployment)
-- [Database Backups](./database-backups)
-
-External Integrations
+- [Mobile App](./mobile-overview)

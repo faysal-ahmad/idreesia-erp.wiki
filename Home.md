@@ -2,6 +2,8 @@
 
 This is a custom built ERP to automate and digitize the processes for `Idreesia`, a non-profit organization, to fulfill the requirements and process flows of the organization.
 
+The system is available as a **web application** (used from a computer) and a **mobile app** (used from a phone). What you see depends on the permissions an administrator has given you. If a module below is missing from your menu, you don't have access to it.
+
 ## Web Home Page
 
 <img src="web-home-page.png" alt="Web Home Page" />
@@ -10,12 +12,15 @@ This is a custom built ERP to automate and digitize the processes for `Idreesia`
 
 <img src="mobile-main-page.png" alt="Mobile Main Page" width="200"/>
 
-## Technologies
+## Modules
 
-The front-end is built using React and uses the Antd library for building the UI. Back-end is built on Meteor and MongoDB. GraphQL is used for communicating between the layers.
-
-The front-end react code is currently a mixture of code using both HOC and hooks. Initially, all components were using HOC for data loading using GraphQL. After the introduction of React Hooks, it is being gradually ported over to use hooks.
-
-## Building & Deployment
-
-The application is deployed as docker containers on Digital Ocean. The github repository is linked to CircleCI that builds the apps on every push to the master branch. It then builds docker containers for each of the sub-applications (Web, Mobile and Jobs) and pushes the continers to Docker Hub. From Docker Hub these containers are pulled to the Digital Ocean droplet and deployed.
+| Module | What it's for |
+|--------|---------------|
+| [Admin](./admin-main) | Users, permissions, organization locations and committees, reference data |
+| [HR Employees](./hr-employees-main) | Employee records, leaves, loans, bonuses and salary sheets |
+| [HR Karkuns](./hr-karkuns-main) | Karkun records, teams, duty planning and attendance |
+| [Purchasing](./purchasing-main) | Requisitions, quotes, orders, receipts, invoices and payments |
+| [Stores](./stores-main) | Stock items, receipts, issuance, purchases and stock adjustments |
+| [Security](./security-main) | Events, visitor registration and stays |
+| [Workspaces](./workspaces-main) | Mehfil and committee workspaces with discussions, documents, meetings, polls and projects |
+| [Mobile App](./mobile-overview) | What you can do from your phone |
