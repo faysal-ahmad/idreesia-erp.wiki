@@ -1,26 +1,60 @@
-# Overview
+# Welcome to the Idreesia ERP
 
-This is a custom built ERP to automate and digitize the processes for `Idreesia`, a non-profit organization, to fulfill the requirements and process flows of the organization.
+The Idreesia ERP is the system Idreesia uses to run its day-to-day work in one place: people and organization records, HR, purchasing, stores, security and the work of mehfil and committee teams. It replaces paper registers and scattered spreadsheets so everyone works from the same up-to-date information.
 
-The system is available as a **web application** (used from a computer) and a **mobile app** (used from a phone). What you see depends on the permissions an administrator has given you. If a module below is missing from your menu, you don't have access to it.
+You can use it in two ways:
 
-## Web Home Page
+- **Web application:** on a computer, for the full set of screens.
+- **Mobile app:** on an Android phone or iPhone, for the things you need on the move. See the [Mobile App guide](./mobile-overview).
 
-<img src="web-home-page.png" alt="Web Home Page" />
+## What you will see
 
-## Mobile Main Page
+The system is permission based. An administrator decides which modules and screens each person can use, so your menu may show only some of the modules below. If you need access to something you can't see, ask your administrator.
 
-<img src="mobile-main-page.png" alt="Mobile Main Page" width="200"/>
+## Find your module
 
-## Modules
+### Running the system
 
-| Module | What it's for |
-|--------|---------------|
-| [Admin](./admin-main) | Users, permissions, organization locations and committees, reference data |
-| [HR Employees](./hr-employees-main) | Employee records, leaves, loans, bonuses and salary sheets |
-| [HR Karkuns](./hr-karkuns-main) | Karkun records, teams, duty planning and attendance |
-| [Purchasing](./purchasing-main) | Requisitions, quotes, orders, receipts, invoices and payments |
-| [Stores](./stores-main) | Stock items, receipts, issuance, purchases and stock adjustments |
-| [Security](./security-main) | Events, visitor registration and stays |
-| [Workspaces](./workspaces-main) | Mehfil and committee workspaces with discussions, documents, meetings, polls and projects |
-| [Mobile App](./mobile-overview) | What you can do from your phone |
+| Module | Use it to |
+|--------|-----------|
+| [Admin](./admin-main) | Create users and set their permissions, manage the organization's locations and committees, and maintain shared reference data |
+
+### People and HR
+
+| Module | Use it to |
+|--------|-----------|
+| [HR Employees](./hr-employees-main) | Manage employee records, leaves, loans, bonuses and salary sheets |
+| [HR Karkuns](./hr-karkuns-main) | Manage karkun records and teams, plan duties and review attendance |
+
+### Purchasing and stores
+
+| Module | Use it to |
+|--------|-----------|
+| [Purchasing](./purchasing-main) | Take a purchase from requisition through quotes, order, receipt, invoice and payment |
+| [Stores](./stores-main) | Keep track of stock items, receipts, issuance, purchases and stock adjustments |
+
+### Security and events
+
+| Module | Use it to |
+|--------|-----------|
+| [Security](./security-main) | Manage events, register visitors and track their stays |
+
+### Mehfils and committees
+
+| Module | Use it to |
+|--------|-----------|
+| [Workspaces](./workspaces-main) | Work with your mehfil or committee: duties and attendance, discussions, documents, meetings, polls and projects |
+
+### On your phone
+
+| Guide | Use it to |
+|-------|-----------|
+| [Mobile App](./mobile-overview) | Sign in, check your duties, take part in committee work and, if you have access, handle security and purchasing tasks |
+
+## Where to start
+
+- **New to the system?** Ask your administrator for an account, then read the guide for the module you were given access to.
+- **An administrator?** Start with [Admin](./admin-main) to set up users, groups and permissions.
+- **Mostly on your phone?** Go straight to the [Mobile App](./mobile-overview) guide.
+
+Each guide is organized the same way. It follows the module's menu, explains what each screen is for, gives step-by-step instructions for common tasks, and ends with a table showing which permission allows what.

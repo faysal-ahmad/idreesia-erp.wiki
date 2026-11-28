@@ -2,8 +2,6 @@
 
 The Idreesia mobile app lets you do on your phone many of the things you do on the web: check your duties, take part in committee work, read reports and, if you have access, handle security and purchasing tasks. It works on Android and iPhone.
 
-![Mobile main page](mobile-main-page.png)
-
 The app has four tabs at the bottom: **Home**, **Workspaces**, **Apps** and **Account**. You land on Home after signing in.
 
 ---
