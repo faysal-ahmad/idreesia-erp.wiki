@@ -9,8 +9,7 @@ The sidebar has these entries:
 | Menu item | What it is for |
 |-----------|----------------|
 | Karkuns | The list of karkuns, and each karkun's record |
-| Duty Planning | Plan which team is on duty for each shift, day by day |
-| Duty Attendance | Mark who was present, late or absent |
+| Duty Roster | Who is on duty for each shift, day by day, with their attendance |
 | Attendance Report | Monthly attendance totals, with printouts |
 | Setup > Duties & Shifts, Teams | The duties, their shifts and locations, and the teams that serve them |
 | Administration > Audit Logs, Permissions | History of changes, and who can do what |
@@ -69,26 +68,21 @@ Opening a karkun shows three tabs:
 
 ---
 
-## Duty Planning
+## Duty Roster
 
-Duty Planning decides which team is on duty for each shift at a duty location, and lets you make changes for individual days. Planning is done for one duty location at a time.
+Duty Roster shows who is on duty for each shift at a duty location, day by day, and lets you make changes for individual future days. It also shows the attendance recorded for each karkun. It works on one duty location at a time.
 
-### Open a plan
+### Open a roster
 
-1. Open **Duty Planning**.
+1. Open **Duty Roster**.
 2. In the **Duty** box, choose a duty and then one of its locations. Only duties that have locations are listed.
-3. Use the date box to choose the first day to show, and the **3 Days** / **Week** switch to choose how many days you see.
+3. Use the date box to choose the first day to show, and the **3 Days** / **Week** switch to choose how many days you see. **3 Days** also shows each karkun's photo.
 
-The plan shows one column per day (today is highlighted). Within each day, each shift lists its team and the karkuns on duty. Team members are shown normally; people added just for that day are shown separately. If a shift has nobody, it says "None". If the duty has no shifts yet, a message tells you to add shifts to the duty first (see Duties & Shifts).
+The roster shows one column per day (today is highlighted). Within each day, each shift lists its team and the karkuns on duty. Team members are shown normally; people added just for that day are shown separately. If a shift has nobody, it says "None". If the duty has no shifts yet, a message tells you to add shifts to the duty first (see Duties & Shifts).
 
-<!-- screenshot: Duty Planning week view for one duty location -->
+Which team covers a shift is set on the team itself (see Teams).
 
-### Set the team for a shift
-
-1. On a future day, click the settings (gear) icon next to the shift name and choose **Set team (from tomorrow)**.
-2. Choose a team (only teams of this duty are offered) and click **Save**.
-
-A message confirms "Team saved. The change applies from tomorrow." The team keeps covering that shift every day from then on, until you set a different one.
+<!-- screenshot: Duty Roster week view for one duty location -->
 
 ### Change a single day
 
@@ -100,25 +94,11 @@ On a future day you can adjust who is on duty without changing the team:
 
 A team member who is only available on certain weekdays (see Teams) is left off the days they are not available.
 
-### Locked days
+### Locked days and attendance
 
-Today and earlier days are locked. The plan for those days can no longer be changed, and the screen shows each karkun's attendance mark instead. Changing a team, or a team's members, only affects future days. To record attendance, use **Duty Attendance**.
+Today and earlier days are locked. The roster for those days can no longer be changed, and each karkun shows their attendance mark: **P** (Present), **L** (Late), **A** (Absent) or **—** (not set). Changing a team, or a team's members, only affects future days.
 
----
-
-## Duty Attendance
-
-Duty Attendance uses the same screen layout as Duty Planning (choose a duty location, a start date and **3 Days** or **Week**), but it is for recording attendance.
-
-- **Today:** each karkun on duty has an attendance mark you can click. Choose **Present**, **Late** or **Absent**. Choose **Clear** to remove a mark. An unmarked karkun shows as "Not set".
-- **Earlier days:** the marks are shown but cannot be changed here.
-- **Future days:** no marks are shown yet.
-
-If the duty has no shifts, a message tells you to add shifts first.
-
-Attendance can also be marked automatically. Karkuns can check in and out at the attendance kiosk using their face. The next morning, anyone on yesterday's duty who has no mark yet is marked from their check-in: no check-in means **Absent**, a check-in up to 15 minutes after the shift start (or earlier) means **Present**, and a later check-in means **Late**. If the shift has no start time, a check-in simply means **Present**. Marks you set by hand are never overwritten.
-
-<!-- screenshot: Duty Attendance for today with the mark menu open -->
+Attendance can't be marked on this page. It comes from the attendance kiosk, where karkuns check in and out using their face. The next morning, anyone on yesterday's duty who has no mark yet is marked from their check-in: no check-in means **Absent**, a check-in up to 15 minutes after the shift start (or earlier) means **Present**, and a later check-in means **Late**. If the shift has no start time, a check-in simply means **Present**.
 
 ---
 
@@ -155,11 +135,11 @@ Expand a duty to manage its details:
 - **Shifts:** click add to create a shift with a **Name**, **Start Time** and **End Time**. The list shows start, end and duration. Edit or delete shifts here.
 - **Locations:** the places where the duty is performed. Add, edit or delete locations, each with a **Name**.
 
-A duty only appears in Duty Planning and Duty Attendance once it has at least one location, and it needs shifts before you can plan or record attendance.
+A duty only appears in Duty Roster once it has at least one location, and it needs shifts before anyone can be put on duty.
 
 ### Teams
 
-A team is a group of karkuns that serves one duty. Click **New Team** to create one, with a **Name**, the **Duty**, a **Color** and a **Description**. The list shows each team's name (with its color), coordinators, duty and number of members.
+A team is a group of karkuns that serves one duty. Click **New Team** to create one, with a **Name**, the **Duty**, a **Color** and a **Description**. Optionally choose the **Location** and **Shift** the team covers; it then appears on that shift in Duty Roster. A change to the location or shift applies from tomorrow. The list shows each team's name (with its color), coordinators, duty and number of members.
 
 To add members:
 
@@ -169,7 +149,7 @@ To add members:
 
 Expand a team to see its members with **Name**, **Available days**, **CNIC Number** and **Contact Number**. For each member you can change their available days, **Make Coordinator** (or **Remove as Coordinator**), or remove them from the team after confirming "Remove this person from the team?".
 
-A team that is currently assigned to a shift in Duty Planning cannot be deleted.
+A team that is currently assigned to a shift cannot be deleted.
 
 ---
 
